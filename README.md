@@ -4,9 +4,10 @@ Logos for press, partner pages and "powered by" badges.
 
 | File | Use |
 | --- | --- |
-| `logos/b3ta-logo.svg` | Full logo |
+| `logos/logo.png` | Original logo |
 | `logos/b3ta-logo-t.svg` | Full logo, transparent version |
 | `logos/b3ta-mark.svg` | Mark only (icons, avatars) |
+| `logos/b3ta-logo.svg` | Full logo for christmas |
 
 ## Colours
 
